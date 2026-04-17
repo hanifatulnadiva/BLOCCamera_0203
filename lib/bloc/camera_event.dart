@@ -1,4 +1,4 @@
-import 'package:flutter/animation.dart';
+import 'dart:io';
 import 'package:flutter/material.dart';
 
 sealed class CameraEvent{}
@@ -26,3 +26,4 @@ final class OpenCameraAndCapture extends CameraEvent{
 final class DeleteImage extends CameraEvent{}
 final class ClearImages extends CameraEvent{}
 final class RequestPermissions extends CameraEvent{}
+
